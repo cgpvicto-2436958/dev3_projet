@@ -3,6 +3,7 @@ CREATE TABLE `Serie` (
     `id` INTEGER NOT NULL AUTO_INCREMENT,
     `nom` VARCHAR(191) NOT NULL,
     `description` VARCHAR(191) NULL,
+    `dateEcoute` DATETIME(3) NULL,
     `typeId` INTEGER NOT NULL,
     `etatId` INTEGER NOT NULL,
 

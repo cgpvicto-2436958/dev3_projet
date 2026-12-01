@@ -16,6 +16,7 @@ model Serie {
   id          Int       @id @default(autoincrement())
   nom         String
   description String?
+  dateEcoute  DateTime?
   typeId Int
   type   Type @relation(fields: [typeId], references: [id])
   etatId Int
